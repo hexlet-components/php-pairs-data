@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.2](https://github.com/hexlet-components/php-pairs-data/compare/v2.0.1...v2.0.2) (2026-12-25)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#10](https://github.com/hexlet-components/php-pairs-data/issues/10)) ([9c80951](https://github.com/hexlet-components/php-pairs-data/commit/9c809510233e13ee36edfbcf2c0005c84eddc6cc))
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#11](https://github.com/hexlet-components/php-pairs-data/issues/11)) ([c30e390](https://github.com/hexlet-components/php-pairs-data/commit/c30e390caa4896493a9ee8e7c6ff9de0d398243b))
+* **guardrails:** hk, commitlint, typos, rumdl, lychee, betterleaks, osv-scanner ([95d0bc5](https://github.com/hexlet-components/php-pairs-data/commit/95d0bc560b77cc149d3e9a217b967be644914814))
+
 ## [2.0.1](https://github.com/hexlet-components/php-pairs-data/compare/v2.0.0...v2.0.1) (2026-08-18)
 
 
